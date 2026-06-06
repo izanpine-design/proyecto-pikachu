@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm install 2>&1)",
+      "PowerShell($cmds = 'node','npm','npx','pnpm','yarn'; foreach\\($c in $cmds\\){ $p = Get-Command $c -ErrorAction SilentlyContinue; if\\($p\\){ \"$c -> $\\($p.Source\\)\" } else { \"$c -> NO\" } }; \"PATH node dirs:\"; @\\(\"$env:ProgramFiles\\\\nodejs\",\"$env:LOCALAPPDATA\\\\Programs\\\\nodejs\",\"$env:APPDATA\\\\npm\"\\) | ForEach-Object { if\\(Test-Path $_\\){ \"EXISTS: $_\" } else { \"missing: $_\" } })",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
